@@ -1,2 +1,2 @@
-[![# Documentation](./Images/Banner%20Documentation.png)](/Docs.md)
-[![# Examples](./Images/Banner%20Examples.png)](/Examples.md)
+[![# Documentation](./Images/Banner%20Documentation.png)](/xZenvin/UnitySettingsFramework/wiki/Docs)
+[![# Examples](./Images/Banner%20Examples.png)](/xZenvin/UnitySettingsFramework/wiki/Examples)
